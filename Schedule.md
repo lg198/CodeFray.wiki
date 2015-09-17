@@ -12,4 +12,5 @@
 |**Wednesday, 10/21**|Shaan vs Matt|Quinn vs Mike|Layne vs Josh|
 
 The tournament is scheduled for Friday, November 6th.
-Mr. P will be returning on Monday, 10/19.
+
+Mr. P will be returning on Monday, October 19th.
